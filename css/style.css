@@ -50,6 +50,10 @@ img {
     text-align: center;
 }
 
+.menu-hero {
+    padding: var(--space-s);
+}
+
 
 
 /* Cards */
@@ -112,6 +116,24 @@ img {
 
 .hours dd {
     margin: 0;
+}
+
+
+
+/* MENU SITE*/
+.menu-text ul{
+    padding: 0;
+}
+
+.menu-text li {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.menu-text {
+    padding: var(--space-s);
 }
 
 
