@@ -34,7 +34,7 @@ img {
     padding: var(--space-s) var(--space-m);
 }
 
-.main-nav ul{
+.main-nav ul {
     display: flex;
     gap: var(--space-m);
     padding: 0;
@@ -83,7 +83,7 @@ img {
     object-fit: cover;
 }
 
-.card h3, 
+.card h3,
 .card p {
     padding: 0 var(--space-m);
 }
@@ -123,12 +123,7 @@ img {
 
 
 /* MENU SITE*/
-.menu-hero,
-.booking-hero {
-    padding: var(--space-s);
-}
-
-.menu-list{
+.menu-list {
     padding: 0;
 }
 
@@ -149,6 +144,26 @@ img {
 .site-footer {
     padding: var(--space-l) var(--space-m);
     text-align: center;
+}
+
+
+
+/* BOOKING-SITE */
+.booking {
+    padding: 0 var(--space-m);
+}
+
+.booking-form {
+    padding: var(--space-s);
+}
+
+.personal-info div,
+.practical-info div,
+.message-info,
+button {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-xs) 0;
 }
 
 
@@ -198,6 +213,8 @@ img {
         padding: var(--space-xl);
     }
 
+
+
     /* MENU */
     .menu {
         max-width: 540px;
@@ -205,6 +222,42 @@ img {
 
     .menu-page {
         display: flex;
+        flex-direction: column;
         justify-content: center;
+        align-items: center;
+    }
+
+
+
+    /* BOOKING */
+    .booking-page {
+        max-width: 540px;
+        display: flex;
+        margin: 0 auto;
+        flex-direction: column;
+    }
+
+    .booking-form input,
+    .booking-form select,
+    .booking-form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .practical-info {
+        display: flex;
+        flex-direction: row;
+        gap: var(--space-xs);
+    }
+
+    .practical-info>div {
+        flex: 1;
+        min-width: 0;
+
+        .practical-info input,
+        .practical-info select {
+            width: 100%;
+            box-sizing: border-box;
+        }
     }
 }
